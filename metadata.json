@@ -1,0 +1,5 @@
+{
+  "name": "StreamSwitch",
+  "description": "A professional web-based video production and live streaming switcher interface for Android and Desktop.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
